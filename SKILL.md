@@ -22,6 +22,7 @@ If the user says it looks average or wrong but not where, put one still per mome
 - The starter teaches the method. Never hand it back as the user's film: new character, new place, new light, new story, every time.
 - A sample is one drawing of the same frame with a slightly moved pixel, lens and time. Many samples together give soft light and motion blur. Use 6 to 8 for a storyboard, 16 for a draft, 48 or more for the final.
 - Render: `python scripts/render.py index.html stills 640 360 8 0,48,96` draws those frames. One number at the end (`192`) draws them all and skips finished ones, so it can stop and go on. After any change in the code, use a new folder, or old and new pictures get mixed.
+- Vertical Short: swap the two sizes, 360 640 for stills and 1080 1920 for the final. The height stays the same and the sides are cut off, so decide this before the storyboard, keep the character and what he looks at in the middle, and move the camera back where something important leaves the picture.
 - One render at a time. It needs the whole graphics card.
 
 ## Step 1: Script and voice
