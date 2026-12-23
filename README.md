@@ -15,7 +15,7 @@ Seven steps, and each one is **checked** before you spend tokens on the next.
 
 </div>
 
-<!-- video link goes here after the upload -->
+**▶️ [Watch the tutorial and the full film](https://youtu.be/lVBzG0PYHow)**
 
 ---
 
@@ -129,7 +129,13 @@ Pip and the last light of the forest: 8 seconds, one camera move, already moving
 
 **How much of my plan does it use?** My one minute film, another unfinished film and all the tests took 3% of one week on Max 5x, during the holiday double usage that ends on January 3. Start short, and stay on the storyboard until you like it.
 
+**My first result looks average. What now?** That is normal, mine did too. Go back to the storyboard, say what is wrong in each picture, and don't animate until you like the page. If only one thing is wrong, like the walk or the light, ask for that one thing.
+
+**Do I need Blender or an MCP?** No. Claude writes code, and Chrome draws every frame.
+
 **Which model?** I made the film with Claude Opus 5.6.
+
+**Only for Claude Code?** I made and tested it there. The skill is plain text and Python scripts, so Codex or another coding agent should be able to follow it too, but I haven't tested that yet.
 
 **Mac or Linux?** It should work, but I only tested it on Windows 11.
 

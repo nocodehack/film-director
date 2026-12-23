@@ -10,6 +10,7 @@ Never skip a check, and never tell the user something is ready before you looked
 Talk to the user in short, simple words. Work in a new folder, `film-<name>/`.
 
 If the user only wants one thing fixed in a scene they already have (a walk, the light, the camera), go straight to that step.
+If the user says it looks average or wrong but not where, put one still per moment on a page, name the three weakest things yourself, and fix those before anything else.
 
 ## Before you start
 - Need: Python 3.10+, ffmpeg, Google Chrome, `pip install playwright pillow numpy`. Voice: the user's own recording, or an ElevenLabs key in `ELEVENLABS_API_KEY`. Say what is missing, with the one command that fixes it.
